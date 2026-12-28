@@ -1,0 +1,16 @@
+# Original customer dataset
+/01_data/
+*.xlsx
+*.xls
+*.csv
+
+# Python files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment files
+.env
+venv/
